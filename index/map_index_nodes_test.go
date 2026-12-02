@@ -5,7 +5,7 @@ package index
 
 import (
 	"github.com/pb33f/libopenapi/utils"
-	"github.com/speakeasy-api/jsonpath/pkg/jsonpath"
+	"github.com/pb33f/libopenapi/internal/jsonpath"
 	"github.com/stretchr/testify/assert"
 	"gopkg.in/yaml.v3"
 	"os"

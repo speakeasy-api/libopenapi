@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"github.com/pb33f/libopenapi/datamodel"
 	"github.com/pb33f/libopenapi/utils"
-	"github.com/speakeasy-api/jsonpath/pkg/jsonpath"
+	"github.com/pb33f/libopenapi/internal/jsonpath"
 	"log/slog"
 	"net/http"
 	"net/url"

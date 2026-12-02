@@ -7,7 +7,7 @@ import (
 	"context"
 	"crypto/sha256"
 	"fmt"
-	jsonpathconfig "github.com/speakeasy-api/jsonpath/pkg/jsonpath/config"
+	jsonpathconfig "github.com/pb33f/libopenapi/internal/jsonpath/config"
 	"net/url"
 	"path/filepath"
 	"reflect"
@@ -18,7 +18,7 @@ import (
 	"github.com/pb33f/libopenapi/index"
 	"github.com/pb33f/libopenapi/orderedmap"
 	"github.com/pb33f/libopenapi/utils"
-	"github.com/speakeasy-api/jsonpath/pkg/jsonpath"
+	"github.com/pb33f/libopenapi/internal/jsonpath"
 	"gopkg.in/yaml.v3"
 )
 

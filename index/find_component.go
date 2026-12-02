@@ -5,13 +5,13 @@ package index
 
 import (
 	"fmt"
-	jsonpathconfig "github.com/speakeasy-api/jsonpath/pkg/jsonpath/config"
+	jsonpathconfig "github.com/pb33f/libopenapi/internal/jsonpath/config"
 	"net/url"
 	"path/filepath"
 	"strings"
 
 	"github.com/pb33f/libopenapi/utils"
-	"github.com/speakeasy-api/jsonpath/pkg/jsonpath"
+	"github.com/pb33f/libopenapi/internal/jsonpath"
 	"gopkg.in/yaml.v3"
 )
 
