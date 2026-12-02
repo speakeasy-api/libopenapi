@@ -14,8 +14,8 @@ package index
 
 import (
 	"fmt"
-	"github.com/speakeasy-api/jsonpath/pkg/jsonpath"
-	jsonpathconfig "github.com/speakeasy-api/jsonpath/pkg/jsonpath/config"
+	"github.com/pb33f/libopenapi/internal/jsonpath"
+	jsonpathconfig "github.com/pb33f/libopenapi/internal/jsonpath/config"
 	"log/slog"
 	"os"
 	"path/filepath"
